@@ -49,6 +49,3 @@ My experience includes transistor-level CMOS design, Verilog-A modeling, technic
 ## Connect with Me
 
 [LinkedIn](https://www.linkedin.com/in/osama-eglal-492a17272/) | [Email](mailto:osamaeglal143@gmail.com)
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
